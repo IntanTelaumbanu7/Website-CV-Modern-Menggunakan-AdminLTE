@@ -1,0 +1,51 @@
+# CV Website - Intan Telaumbanua
+
+## Deskripsi Singkat
+
+Website ini merupakan Curriculum Vitae (CV) online milik Intan Telaumbanua yang dibuat menggunakan HTML, CSS, Bootstrap, dan AdminLTE. Tampilan website dirancang modern dengan konsep glassmorphism, animasi background, serta desain responsif agar dapat diakses dengan baik di desktop maupun perangkat mobile.
+
+## Fitur Utama
+
+* Tampilan CV modern dan interaktif
+* Desain responsive untuk desktop dan mobile
+* Background animasi modern
+* Informasi profil dan kontak
+* Integrasi email, WhatsApp, GitHub, dan LinkedIn
+* Menampilkan skill, pendidikan, proyek, dan portofolio
+* Menggunakan AdminLTE dan Font Awesome
+
+## Teknologi yang Digunakan
+
+* HTML5
+* CSS3
+* Bootstrap 4
+* AdminLTE 3
+* Font Awesome
+* Google Fonts
+
+## Struktur File
+
+```
+project-folder/
+│
+├── index.html
+├── style.css
+├── foto.jpeg
+└── README.md
+```
+
+## Informasi Kontak
+
+* Email: [intantelaumbanua2004@gmail.com](mailto:intantelaumbanua2004@gmail.com)
+* GitHub: [https://github.com/IntanTelaumbanu7](https://github.com/IntanTelaumbanu7)
+* LinkedIn: [https://www.linkedin.com/in/intan-telaumbanua-1a475a2a2](https://www.linkedin.com/in/intan-telaumbanua-1a475a2a2)
+* WhatsApp: +62 812-2760-0594
+
+## Tujuan Pembuatan
+
+CV website ini dibuat untuk menampilkan profil, kemampuan, dan pengalaman akademik secara profesional dalam bentuk website modern sehingga dapat digunakan sebagai portofolio pribadi maupun kebutuhan melamar kerja atau magang.
+
+## Author
+
+Intan Telaumbanua
+Mahasiswa Teknik Informatika - Universitas Bale Bandung
